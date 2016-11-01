@@ -2,7 +2,8 @@ Wonderwall is a step-by-step project to create a video wall.
 
 The (baby) steps are:
 
-1. Create a [[GitHub repo|Create GitHub Repo]]
-2. `clone` locally and then create a [[minimal deployable web page|Create Deployable Web Page]]
-3. Next, it is time to make a [[minimal deployable web application|Create Deployable Web App]]
-4. Having used [webpack](http://webpack.github.io/), let's use one of its best capabilities - let's [[add hot module reloading|Add Hot Module Reloading]]  
+1. Create a [[GitHub repo|Create GitHub Repo]];
+2. `clone` locally and then create a [[minimal deployable web page|Create Deployable Web Page]];
+3. Next, it is time to make a [[minimal deployable web application|Create Deployable Web App]];
+4. Having used [webpack](http://webpack.github.io/), let's use one of its best capabilities - let's [[add hot module reloading|Add Hot Module Reloading]];
+5. Now that development can be rapid, let's make sure we [[add some basic acceptance tests|Add Acceptance Test Framework]]...
