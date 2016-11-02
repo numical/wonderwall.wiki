@@ -7,3 +7,5 @@ The (baby) steps are:
 3. Next, it is time to make a [[minimal deployable web application|Create Deployable Web App]];
 4. Having used [webpack](http://webpack.github.io/), let's use one of its best capabilities - let's [[add hot module reloading|Add Hot Module Reloading]];
 5. Now that development can be rapid, let's make sure we [[add some basic acceptance tests|Add Acceptance Test Framework]]...
+
+[[unit test framework|Add Unit Test Framework]]
