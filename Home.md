@@ -7,6 +7,8 @@ The (baby) steps are:
 3. Next, it is time to make a [[minimal deployable web application|Create Deployable Web App]];
 4. Having used [webpack](http://webpack.github.io/), let's use one of its best capabilities - let's [[add hot module reloading|Add Hot Module Reloading]];
 5. Now that development can be rapid, let's make sure we [[add some basic acceptance tests|Add Acceptance Test Framework]].
-6. No unit tests..? Well our app is so simple as to be almost untestable.  So now time to take a big step towards towards a web application - [[introducing React|Introducing React]]...
+6. No unit tests..? Well our app is so simple as to be almost untestable.  So now time to take a big step towards towards a web application - [[introducing React|Introducing React]].
+7. Looking good!  But have you seen the size of our 'Hello World' app? 700kB+! Time to [[configure the production build|Configure Production Build]]...
+
 
 [[unit test framework|Add Unit Test Framework]]
