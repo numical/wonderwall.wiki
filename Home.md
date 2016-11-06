@@ -12,4 +12,8 @@ The (baby) steps are:
 8. Ok, down to 155kB.  Still a lot of bits to simply say hello.  So, time to exercise React, but before we do start creating a real web app, we had better [[add a unit test framework|Add Unit Test Framework]]...
 
 
-[[unit test framework|Add Unit Test Framework]]
+
+**Next Steps**
+* routing
+* security
+* finally - a video!
