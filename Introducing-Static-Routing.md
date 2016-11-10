@@ -46,6 +46,8 @@ This leaves the issue of subdomains.  We are going to assume a sub-domain of `wo
 * modify `app.js` to set a `basename` on the `browserHistory` as explained in [this issue](https://github.com/ReactTraining/react-router/issues/353);
 *  add a `publicPath` to the `output` element of `webpack.config.js`;
 * modify the `.htaccess` file so that its root is actually the subdomain root;
+
+(Note: this stage of the development is viewable at [this tag](https://github.com/numical/wonderwall/tree/basic_2_page_routing_on_subdomain)).
   
 **What about subdomain on acceptance tests..?**
 
