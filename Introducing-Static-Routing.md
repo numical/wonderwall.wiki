@@ -23,16 +23,16 @@ At this stage we have real functionality, even if it is not too impressive.  Rea
 (Note: this stage of the development is viewable at [this tag](https://github.com/numical/wonderwall/tree/basic_2_page_routing_test)).
 
 Now, everything appears to work but there are several problems at this stage:
-* on an unconfigured web server, the routing will work if the in-page links are used but not if non-root url's are used, as the webserver should pass all URL's to the root `index.html` for webpack router to do its magic; (it works on `webpack-dev-server` as we have added the `--history-api-fallback' flag);
+* on an unconfigured web server, the routing will work if the in-page links are used but not if non-root url's are used, as the webserver should pass all URL's to the root `index.html` for webpack router to do its magic; 
 * as a consequence, the acceptance test is a sequential set of assertions based on the previous tests' actions; this is _very_ poor design as tests are neither independent nor modular;
 * deploying to a root domain (`https://www.mydomain.com/`) will work fine, but not to any sub-domain (`https://www.mydomain.com/subdomain/').
 
 Let's address these issues in turn:
 
-We need a webserver that can pass all URL's to the root.  This may either be an html redirect or a rewrite.  There are three scenarios:
-* unit tests: webpack-dev-server - we have already added the `--history-api-fallback' flag to enable this;
+We need a webserver that can pass all URL's to the root via an HTTP rewrite.
+* unit tests: webpack-dev-server - add the `--history-api-fallback' flag to enable this;
 * acceptance tests: http-server cannot support this so we need a new test server;
-* production: we will assume an [apache](http://httpd.apache.org/) server in production and hence must add a project-specific `.htaccess` file.
+* production: we will assume an [apache](http://httpd.apache.org/) server in production and hence must add a project-specific `.htaccess` file with the necessary rewrite rules.
 
 For acceptance tests we will use [superstatic](https://www.npmjs.com/package/superstatic) instead of http-server:
 ```shell
