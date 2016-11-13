@@ -40,9 +40,3 @@ Now for the acceptance tests: these are rewritten to produce groups of (rather r
 
 Everything should now work and can be seen at [this branch](https://github.com/numical/wonderwall/tree/introduce-react-router). 
 
-
-
-
-...
-
-...
