@@ -10,7 +10,8 @@ The (baby) steps are:
 6. No unit tests..? Well our app is so simple as to be almost untestable.  So now time to take a big step towards towards a web application - [[introducing React|Introducing React]].
 7. Looking good!  But have you seen the size of our 'Hello World' app? 700kB+! Time to [[configure the production build|Configure Production Build]]
 8. Ok, down to 155kB.  Still a lot of bits to simply say hello.  So, time to exercise React, but before we do start creating a real web app, we had better [[add a unit test framework|Add Unit Test Framework]]
-9. Now we have the confidence of regression tests we can start making a functional app.  Let's [[introduce routing|Introducing Static Routing]]...
+9. Now we have the confidence of regression tests we can start making a functional app.  Let's [[introduce routing|Introducing Static Routing]].
+10. Routing now works - as long as the app is deployed on the root domain.  As wonderwall is a learning exercise, let's make life harder for ourselves and enable [[deploying to a subdomain|Deploying to a Subdomain]]...
 
 
 **Next Steps**
